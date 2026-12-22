@@ -102,6 +102,11 @@ footer h2{color:#fff}
 footer p{margin-top:10px}
 footer .btn{background:#fff;border-color:#fff}
 footer .btn:hover{background:var(--ink);color:#fff}
+footer .btn.ghost{background:transparent;border-color:#5a626f;color:#fff}
+footer .btn.ghost:hover{border-color:#fff}
+footer .actions{margin-top:0}
+.mail{font-size:clamp(18px,2.2vw,22px);color:#fff;font-weight:500;text-underline-offset:6px;text-decoration-color:#6d7583;overflow-wrap:anywhere}
+footer :focus-visible{outline-color:#fff}
 @media(max-width:960px){
  .hero .wrap,.split{grid-template-columns:1fr}
  .steps{grid-template-columns:repeat(2,1fr)}
@@ -148,7 +153,7 @@ footer .btn:hover{background:var(--ink);color:#fff}
     <p class="lead"><span class="ko">제조·물류 현장을 직접 찾아가 신규 고객을 발굴합니다. 작업환경을 분석하고, 시연하고, 제안해 매출을 만듭니다.</span><span class="en">I visit factories and logistics sites to win new customers. I study how people work there, run the demo, make the offer and close the sale.</span></p>
     <div class="actions">
       <a class="btn main" href="#clients"><span class="ko">고객사 성과 보기</span><span class="en">See client results</span></a>
-      <a class="btn" href="#career"><span class="ko">경력 보기</span><span class="en">See career</span></a>
+      <a class="btn" href="#contact"><span class="ko">연락하기</span><span class="en">Contact me</span></a>
     </div>
   </div>
   <figure class="chart">
@@ -271,10 +276,13 @@ footer .btn:hover{background:var(--ink);color:#fff}
 </div></section>
 </main>
 
-<footer><div class="wrap">
-  <div><h2><span class="ko">현장 사진도 확인해 보세요</span><span class="en">See the work on site</span></h2>
-  <p><span class="ko">고객 미팅, 시연, 전시회 사진을 Notion에 모아 두었습니다.</span><span class="en">Photos of client meetings, demos and trade shows are on Notion (in Korean).</span></p></div>
-  <a class="btn" href="https://yellow-crocodile-c08.notion.site/B2B-1996c835a41c8268be83019e69c9c4ba" target="_blank" rel="noopener"><span class="ko">현장 사진 보기</span><span class="en">View photos</span></a>
+<footer id="contact"><div class="wrap">
+  <div><h2><span class="ko">이메일로 연락해 주세요</span><span class="en">Get in touch by email</span></h2>
+  <p><a class="mail" href="mailto:gusdnr5184@naver.com">gusdnr5184@naver.com</a></p></div>
+  <div class="actions">
+    <a class="btn" href="mailto:gusdnr5184@naver.com"><span class="ko">이메일 보내기</span><span class="en">Send an email</span></a>
+    <a class="btn ghost" href="https://yellow-crocodile-c08.notion.site/B2B-1996c835a41c8268be83019e69c9c4ba" target="_blank" rel="noopener"><span class="ko">Notion 현장 사진 보기</span><span class="en">Site photos on Notion (Korean)</span></a>
+  </div>
 </div></footer>
 <script>
 (function(){
